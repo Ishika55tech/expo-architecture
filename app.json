@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Expo Architecture",
+    "slug": "expo-architecture",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "scheme": "expoarchitecture",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.expoarchitecture"
+    },
+    "android": {
+      "package": "com.example.expoarchitecture"
+    },
+    "web": {
+      "output": "static"
+    },
+    "plugins": ["expo-router"],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
